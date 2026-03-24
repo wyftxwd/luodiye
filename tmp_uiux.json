@@ -1,0 +1,204 @@
+{
+  "landing": {
+    "domain": "landing",
+    "query": "hero features CTA logistics SaaS landing page",
+    "file": "landing.csv",
+    "count": 3,
+    "results": [
+      {
+        "Pattern Name": "AI Personalization Landing",
+        "Keywords": "ai, personalization, smart, recommendation, dynamic",
+        "Section Order": "1. Dynamic hero (personalized), 2. Relevant features, 3. Tailored testimonials, 4. Smart CTA",
+        "Primary CTA Placement": "Context-aware placement based on user segment",
+        "Color Strategy": "Adaptive based on user data. A/B test color variations per segment.",
+        "Conversion Optimization": "20%+ conversion with personalization. Requires analytics integration. Fallback for new users."
+      },
+      {
+        "Pattern Name": "Hero + Features + CTA",
+        "Keywords": "hero, hero-centric, features, feature-rich, cta, call-to-action",
+        "Section Order": "1. Hero with headline/image, 2. Value prop, 3. Key features (3-5), 4. CTA section, 5. Footer",
+        "Primary CTA Placement": "Hero (sticky) + Bottom",
+        "Color Strategy": "Hero: Brand primary or vibrant. Features: Card bg #FAFAFA. CTA: Contrasting accent color",
+        "Conversion Optimization": "Deep CTA placement. Use contrasting color (at least 7:1 contrast ratio). Sticky navbar CTA."
+      },
+      {
+        "Pattern Name": "Pricing Page + CTA",
+        "Keywords": "pricing, plans, tiers, comparison, cta",
+        "Section Order": "1. Hero (pricing headline), 2. Price comparison cards, 3. Feature comparison table, 4. FAQ section, 5. Final CTA",
+        "Primary CTA Placement": "Each card: CTA button. Sticky CTA in nav",
+        "Color Strategy": "Free: Grey, Starter: Blue, Pro: Green/Gold, Enterprise: Dark. Cards: 1px border, shadow",
+        "Conversion Optimization": "Recommend starter plan (pre-select/highlight). Show annual discount (20-30%). Use FAQs to address concerns."
+      }
+    ]
+  },
+  "style": {
+    "domain": "style",
+    "query": "glassmorphism premium dark elegant modern aurora gradient",
+    "file": "styles.csv",
+    "count": 3,
+    "results": [
+      {
+        "Style Category": "Aurora UI",
+        "Type": "General",
+        "Keywords": "Vibrant gradients, smooth blend, Northern Lights effect, mesh gradient, luminous, atmospheric, abstract",
+        "Primary Colors": "Complementary: Blue-Orange, Purple-Yellow, Electric Blue #0080FF, Magenta #FF1493, Cyan #00FFFF",
+        "Effects & Animation": "Large flowing CSS/SVG gradients, subtle 8-12s animations, depth via color layering, smooth morph",
+        "Best For": "Modern SaaS, creative agencies, branding, music platforms, lifestyle, premium products, hero sections",
+        "Performance": "⚠ Good",
+        "Accessibility": "⚠ Text contrast",
+        "Framework Compatibility": "Tailwind 9/10, CSS-in-JS 10/10",
+        "Complexity": "Medium"
+      },
+      {
+        "Style Category": "Glassmorphism",
+        "Type": "General",
+        "Keywords": "Frosted glass, transparent, blurred background, layered, vibrant background, light source, depth, multi-layer",
+        "Primary Colors": "Translucent white: rgba(255,255,255,0.1-0.3)",
+        "Effects & Animation": "Backdrop blur (10-20px), subtle border (1px solid rgba white 0.2), light reflection, Z-depth",
+        "Best For": "Modern SaaS, financial dashboards, high-end corporate, lifestyle apps, modal overlays, navigation",
+        "Performance": "⚠ Good",
+        "Accessibility": "⚠ Ensure 4.5:1",
+        "Framework Compatibility": "Tailwind 9/10, MUI 8/10, Chakra 8/10",
+        "Complexity": "Medium"
+      },
+      {
+        "Style Category": "Dark Mode (OLED)",
+        "Type": "General",
+        "Keywords": "Dark theme, low light, high contrast, deep black, midnight blue, eye-friendly, OLED, night mode, power efficient",
+        "Primary Colors": "Deep Black #000000, Dark Grey #121212, Midnight Blue #0A0E27",
+        "Effects & Animation": "Minimal glow (text-shadow: 0 0 10px), dark-to-light transitions, low white emission, high readability, visible focus",
+        "Best For": "Night-mode apps, coding platforms, entertainment, eye-strain prevention, OLED devices, low-light",
+        "Performance": "⚡ Excellent",
+        "Accessibility": "✓ WCAG AAA",
+        "Framework Compatibility": "Tailwind 10/10, MUI 10/10, Chakra 10/10",
+        "Complexity": "Low"
+      }
+    ]
+  },
+  "color": {
+    "domain": "color",
+    "query": "SaaS logistics enterprise B2B corporate platform",
+    "file": "colors.csv",
+    "count": 3,
+    "results": [
+      {
+        "Product Type": "B2B Service",
+        "Keywords": "b2b, service",
+        "Primary (Hex)": "#0F172A",
+        "Secondary (Hex)": "#334155",
+        "CTA (Hex)": "#0369A1",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#020617",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Professional blue + neutral grey"
+      },
+      {
+        "Product Type": "Logistics/Delivery",
+        "Keywords": "logistics, delivery",
+        "Primary (Hex)": "#3B82F6",
+        "Secondary (Hex)": "#60A5FA",
+        "CTA (Hex)": "#F97316",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#1E293B",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Blue (#2563EB) + Orange (tracking) + Green (delivered)"
+      },
+      {
+        "Product Type": "SaaS (General)",
+        "Keywords": "saas, general",
+        "Primary (Hex)": "#2563EB",
+        "Secondary (Hex)": "#3B82F6",
+        "CTA (Hex)": "#F97316",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#1E293B",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Trust blue + accent contrast"
+      }
+    ]
+  },
+  "typography": {
+    "domain": "typography",
+    "query": "clean modern professional corporate SaaS heading",
+    "file": "typography.csv",
+    "count": 3,
+    "results": [
+      {
+        "Font Pairing Name": "Modern Professional",
+        "Category": "Sans + Sans",
+        "Heading Font": "Poppins",
+        "Body Font": "Open Sans",
+        "Mood/Style Keywords": "modern, professional, clean, corporate, friendly, approachable",
+        "Best For": "SaaS, corporate sites, business apps, startups, professional services",
+        "Google Fonts URL": "https://fonts.google.com/share?selection.family=Open+Sans:wght@300;400;500;600;700|Poppins:wght@400;500;600;700",
+        "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;500;600;700&family=Poppins:wght@400;500;600;700&display=swap');",
+        "Tailwind Config": "fontFamily: { heading: ['Poppins', 'sans-serif'], body: ['Open Sans', 'sans-serif'] }",
+        "Notes": "Geometric Poppins for headings, humanist Open Sans for readability."
+      },
+      {
+        "Font Pairing Name": "Friendly SaaS",
+        "Category": "Sans + Sans",
+        "Heading Font": "Plus Jakarta Sans",
+        "Body Font": "Plus Jakarta Sans",
+        "Mood/Style Keywords": "friendly, modern, saas, clean, approachable, professional",
+        "Best For": "SaaS products, web apps, dashboards, B2B, productivity tools",
+        "Google Fonts URL": "https://fonts.google.com/share?selection.family=Plus+Jakarta+Sans:wght@300;400;500;600;700",
+        "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');",
+        "Tailwind Config": "fontFamily: { sans: ['Plus Jakarta Sans', 'sans-serif'] }",
+        "Notes": "Single versatile font. Modern alternative to Inter."
+      },
+      {
+        "Font Pairing Name": "Corporate Trust",
+        "Category": "Sans + Sans",
+        "Heading Font": "Lexend",
+        "Body Font": "Source Sans 3",
+        "Mood/Style Keywords": "corporate, trustworthy, accessible, readable, professional, clean",
+        "Best For": "Enterprise, government, healthcare, finance, accessibility-focused",
+        "Google Fonts URL": "https://fonts.google.com/share?selection.family=Lexend:wght@300;400;500;600;700|Source+Sans+3:wght@300;400;500;600;700",
+        "CSS Import": "@import url('https://fonts.googleapis.com/css2?family=Lexend:wght@300;400;500;600;700&family=Source+Sans+3:wght@300;400;500;600;700&display=swap');",
+        "Tailwind Config": "fontFamily: { heading: ['Lexend', 'sans-serif'], body: ['Source Sans 3', 'sans-serif'] }",
+        "Notes": "Lexend designed for readability. Excellent accessibility."
+      }
+    ]
+  },
+  "ux": {
+    "domain": "ux",
+    "query": "landing hero CTA button scroll animation hover interaction",
+    "file": "ux-guidelines.csv",
+    "count": 3,
+    "results": [
+      {
+        "Category": "Animation",
+        "Issue": "Hover vs Tap",
+        "Platform": "All",
+        "Description": "Hover effects don't work on touch devices",
+        "Do": "Use click/tap for primary interactions",
+        "Don't": "Rely only on hover for important actions",
+        "Code Example Good": "onClick handler",
+        "Code Example Bad": "onMouseEnter only",
+        "Severity": "High"
+      },
+      {
+        "Category": "Interaction",
+        "Issue": "Hover States",
+        "Platform": "Web",
+        "Description": "Visual feedback on interactive elements",
+        "Do": "Change cursor and add subtle visual change",
+        "Don't": "No hover feedback on clickable elements",
+        "Code Example Good": "hover:bg-gray-100 cursor-pointer",
+        "Code Example Bad": "No hover style",
+        "Severity": "Medium"
+      },
+      {
+        "Category": "Navigation",
+        "Issue": "Smooth Scroll",
+        "Platform": "Web",
+        "Description": "Anchor links should scroll smoothly to target section",
+        "Do": "Use scroll-behavior: smooth on html element",
+        "Don't": "Jump directly without transition",
+        "Code Example Good": "html { scroll-behavior: smooth; }",
+        "Code Example Bad": "<a href='#section'> without CSS",
+        "Severity": "High"
+      }
+    ]
+  }
+}

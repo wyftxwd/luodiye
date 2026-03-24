@@ -1,0 +1,160 @@
+{
+  "fresh_style": {
+    "domain": "style",
+    "query": "fresh light pure clean modern minimal glassmorphism white",
+    "file": "styles.csv",
+    "count": 3,
+    "results": [
+      {
+        "Style Category": "Glassmorphism",
+        "Type": "General",
+        "Keywords": "Frosted glass, transparent, blurred background, layered, vibrant background, light source, depth, multi-layer",
+        "Primary Colors": "Translucent white: rgba(255,255,255,0.1-0.3)",
+        "Effects & Animation": "Backdrop blur (10-20px), subtle border (1px solid rgba white 0.2), light reflection, Z-depth",
+        "Best For": "Modern SaaS, financial dashboards, high-end corporate, lifestyle apps, modal overlays, navigation",
+        "Performance": "⚠ Good",
+        "Accessibility": "⚠ Ensure 4.5:1",
+        "Framework Compatibility": "Tailwind 9/10, MUI 8/10, Chakra 8/10",
+        "Complexity": "Medium"
+      },
+      {
+        "Style Category": "Minimal & Direct",
+        "Type": "Landing Page",
+        "Keywords": "Minimal text, white space heavy, single column layout, direct messaging, clean typography, visual-centric, fast-loading",
+        "Primary Colors": "Monochromatic primary, white background, single accent color for CTA, black/dark grey text",
+        "Effects & Animation": "Very subtle hover effects, minimal animations, fast page load (no heavy animations), smooth scroll",
+        "Best For": "Simple service landing pages, indie products, consulting services, micro SaaS, freelancer portfolios",
+        "Performance": "⚡ Excellent",
+        "Accessibility": "✓ WCAG AAA",
+        "Framework Compatibility": null,
+        "Complexity": null
+      },
+      {
+        "Style Category": "Minimalism & Swiss Style",
+        "Type": "General",
+        "Keywords": "Clean, simple, spacious, functional, white space, high contrast, geometric, sans-serif, grid-based, essential",
+        "Primary Colors": "Monochromatic, Black #000000, White #FFFFFF",
+        "Effects & Animation": "Subtle hover (200-250ms), smooth transitions, sharp shadows if any, clear type hierarchy, fast loading",
+        "Best For": "Enterprise apps, dashboards, documentation sites, SaaS platforms, professional tools",
+        "Performance": "⚡ Excellent",
+        "Accessibility": "✓ WCAG AAA",
+        "Framework Compatibility": "Tailwind 10/10, Bootstrap 9/10, MUI 9/10",
+        "Complexity": "Low"
+      }
+    ]
+  },
+  "avant_garde_hero": {
+    "domain": "landing",
+    "query": "avant-garde modern bento grid immersive interactive apple-style hero",
+    "file": "landing.csv",
+    "count": 3,
+    "results": [
+      {
+        "Pattern Name": "Horizontal Scroll Journey",
+        "Keywords": "horizontal, scroll, journey, gallery, storytelling, panoramic",
+        "Section Order": "1. Intro (Vertical), 2. The Journey (Horizontal Track), 3. Detail Reveal, 4. Vertical Footer",
+        "Primary CTA Placement": "Floating Sticky CTA or End of Horizontal Track",
+        "Color Strategy": "Continuous palette transition. Chapter colors. Progress bar #000000.",
+        "Conversion Optimization": "Immersive product discovery. High engagement. Keep navigation visible.\n28,Bento Grid Showcase,bento"
+      },
+      {
+        "Pattern Name": "Immersive/Interactive Experience",
+        "Keywords": "immersive, interactive, experience, 3d, animation",
+        "Section Order": "1. Full-screen interactive element, 2. Guided product tour, 3. Key benefits revealed, 4. CTA after completion",
+        "Primary CTA Placement": "After interaction complete + Skip option for impatient users",
+        "Color Strategy": "Immersive experience colors. Dark background for focus. Highlight interactive elements.",
+        "Conversion Optimization": "40% higher engagement. Performance trade-off. Provide skip option. Mobile fallback essential."
+      },
+      {
+        "Pattern Name": "Portfolio Grid",
+        "Keywords": "portfolio, grid, showcase, gallery, masonry",
+        "Section Order": "1. Hero (Name/Role), 2. Project Grid (Masonry), 3. About/Philosophy, 4. Contact",
+        "Primary CTA Placement": "Project Card Hover + Footer Contact",
+        "Color Strategy": "Neutral background (let work shine). Text: Black/White. Accent: Minimal.",
+        "Conversion Optimization": " hover overlay info"
+      }
+    ]
+  },
+  "fresh_color": {
+    "domain": "color",
+    "query": "fresh light blue cyan ocean clear water",
+    "file": "colors.csv",
+    "count": 3,
+    "results": [
+      {
+        "Product Type": "Cleaning Service",
+        "Keywords": "cleaning, service",
+        "Primary (Hex)": "#3B82F6",
+        "Secondary (Hex)": "#60A5FA",
+        "CTA (Hex)": "#F97316",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#1E293B",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Fresh Blue (#00B4D8) + Clean White + Green"
+      },
+      {
+        "Product Type": "Dental Practice",
+        "Keywords": "dental, practice",
+        "Primary (Hex)": "#3B82F6",
+        "Secondary (Hex)": "#60A5FA",
+        "CTA (Hex)": "#F97316",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#1E293B",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Fresh Blue + White + Smile Yellow accent"
+      },
+      {
+        "Product Type": "Automotive/Car Dealership",
+        "Keywords": "automotive, car, dealership",
+        "Primary (Hex)": "#3B82F6",
+        "Secondary (Hex)": "#60A5FA",
+        "CTA (Hex)": "#F97316",
+        "Background (Hex)": "#F8FAFC",
+        "Text (Hex)": "#1E293B",
+        "Border (Hex)": "#E2E8F0",
+        "Notes": "Brand colors + Metallic accents + Dark/Light"
+      }
+    ]
+  },
+  "icons_ux": {
+    "domain": "ux",
+    "query": "icon hover contrast white invisible accessible color",
+    "file": "ux-guidelines.csv",
+    "count": 3,
+    "results": [
+      {
+        "Category": "Accessibility",
+        "Issue": "Color Contrast",
+        "Platform": "All",
+        "Description": "Text must be readable against background",
+        "Do": "Minimum 4.5:1 ratio for normal text",
+        "Don't": "Low contrast text",
+        "Code Example Good": "#333 on white (7:1)",
+        "Code Example Bad": "#999 on white (2.8:1)",
+        "Severity": "High"
+      },
+      {
+        "Category": "Accessibility",
+        "Issue": "Color Only",
+        "Platform": "All",
+        "Description": "Don't convey information by color alone",
+        "Do": "Use icons/text in addition to color",
+        "Don't": "Red/green only for error/success",
+        "Code Example Good": "Red text + error icon",
+        "Code Example Bad": "Red border only for error",
+        "Severity": "High"
+      },
+      {
+        "Category": "Typography",
+        "Issue": "Contrast Readability",
+        "Platform": "All",
+        "Description": "Body text needs good contrast",
+        "Do": "Use darker text on light backgrounds",
+        "Don't": "Gray text on gray background",
+        "Code Example Good": "text-gray-900 on white",
+        "Code Example Bad": "text-gray-400 on gray-100",
+        "Severity": "High"
+      }
+    ]
+  }
+}

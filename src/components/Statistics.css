@@ -1,0 +1,92 @@
+/* ================================================================
+   Statistics - Premium Dark Section
+   ================================================================ */
+
+.statistics {
+  position: relative;
+  padding: var(--space-20) 0;
+  overflow: hidden;
+}
+
+.statistics__bg {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    160deg,
+    var(--color-primary-900) 0%,
+    #0d1f3c 50%,
+    var(--color-primary-800) 100%
+  );
+}
+
+.statistics__bg::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background-image:
+    radial-gradient(ellipse 900px 400px at 20% 50%, rgba(37, 99, 235, 0.1), transparent),
+    radial-gradient(ellipse 700px 350px at 80% 50%, rgba(124, 58, 237, 0.06), transparent);
+}
+
+.statistics__grid {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: var(--space-6);
+}
+
+.statistics__item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+  text-align: center;
+  padding: var(--space-6) var(--space-4);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-base);
+}
+
+.statistics__item:hover {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.statistics__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  margin-bottom: var(--space-1);
+  color: var(--color-accent);
+  background: rgba(77, 201, 246, 0.08);
+  border: 1px solid rgba(77, 201, 246, 0.1);
+  border-radius: var(--radius-md);
+}
+
+.statistics__value {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-4xl);
+  font-weight: 800;
+  color: var(--color-white);
+  letter-spacing: -0.03em;
+}
+
+.statistics__label {
+  font-size: var(--font-size-sm);
+  color: rgba(255, 255, 255, 0.45);
+  font-weight: 500;
+}
+
+@media (max-width: 1024px) {
+  .statistics__grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-8);
+  }
+}
+
+@media (max-width: 640px) {
+  .statistics__grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

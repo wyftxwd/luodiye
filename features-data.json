@@ -1,0 +1,178 @@
+{
+  "hero": {
+    "title": "蓝鳛Bluefish",
+    "subtitle": "让国际物流更简单、更透明、更智能",
+    "description": "一站式国际海运数字化服务平台，为货运代理和贸易商提供全方位解决方案",
+    "cta": {
+      "primary": "快速体验",
+      "secondary": "预约演示"
+    }
+  },
+  "coreBusiness": [
+    {
+      "title": "海运整箱 / 拼箱",
+      "description": "覆盖全球主要航线，提供整箱FCL与拼箱LCL灵活选择，30+家船公司一手资源，运价透明实时可查",
+      "highlights": ["整箱/拼箱灵活配置", "30+船公司直连", "运价实时查询", "全航线覆盖"]
+    },
+    {
+      "title": "DDU/DDP 全程物流",
+      "description": "从起运港到目的地的门到门全程物流管理，包含清关、派送、关税代付，一站式无忧交付",
+      "highlights": ["门到门一站式服务", "清关报关代理", "关税代付方案", "全程货物追踪"]
+    },
+    {
+      "title": "项目物流",
+      "description": "框架箱、开顶箱、散杂和大件运输、危险品运输等特殊货物专业物流解决方案",
+      "highlights": ["特种箱多资源优势", "大件设备运输", "危险品专业服务", "定制化项目方案"]
+    }
+  ],
+  "shippingRoutes": [
+    {
+      "id": "india-pakistan",
+      "name": "印巴航线",
+      "ports": [
+        "印度西：NHAVA SHEVA, MUNDRA, PIPAVAV",
+        "印度东：CHENNAI, KATTUPALLI, VIZAG",
+        "尼泊尔：BIRGANJ",
+        "斯里兰卡：COLOMBO",
+        "孟加拉：CHATTOGRAM",
+        "巴基斯坦：KARACHI(S,K,P)"
+      ],
+      "advantages": [
+        "垂直资源：WHL, CUL, ZIM, SLS, SNL, COSCO, UNIFEEDER, SKR, MSC",
+        "运价优势明显：SNL, MSC, SKR, WHL, HEUNG-A, UNIFEEDER",
+        "电商保价服务：CMA, OOCL, MSK",
+        "箱东资源丰富，运价优势明显，可承接小柜"
+      ]
+    },
+    {
+      "id": "southeast-asia",
+      "name": "东南亚航线",
+      "ports": [
+        "越南：HOCHIMINH, HAIPHONG",
+        "新马：PORT KELANG, TANJUNG PELEPAS, PENANG, SINGAPORE",
+        "泰国：LAEM CHABANG, BANGKOK",
+        "印尼：JAKARTA, SURABAYA, SEMARANG",
+        "菲律宾：MANILA, CEBU, DAVAO"
+      ],
+      "advantages": [
+        "垂直资源：EMC, COSCO, SITC, YML, MSC, NBOS, SNL，可接OOG",
+        "多船司组合方案：结合船司CCA模式，匹配最优多式联运方案",
+        "全链路产品：中国出口到东南亚全链路物流解决方案",
+        "联合联盟：KMTC, CNC, TSL, OOCL, MSK, ONE"
+      ]
+    },
+    {
+      "id": "latin-america",
+      "name": "中南美航线",
+      "ports": [
+        "南美西：MANZANILLO, LAZARO, CHANCAY, SAN ANTONIO, BUENAVENTURA",
+        "南美东：NAVEGANTES, PARANAGUA, MONTEVIDEO, ITAPOA, SANTOS"
+      ],
+      "advantages": [
+        "垂直资源：COSCO, EMC, MSC, MSK, HMM, SNL",
+        "南美东航线：提供直达+中转+DG+OOG的全方位服务",
+        "COSCO+MSK可提供中长期锁价服务",
+        "全链路产品至墨西哥七天清关，自动化程度高"
+      ]
+    },
+    {
+      "id": "usa",
+      "name": "美国航线",
+      "ports": [
+        "美西：LOS ANGELES, LONG BEACH, OAKLAND, SEATTLE(TACOMA)",
+        "美东：NORFOLK, NEW YORK, SAVANNAH, BALTIMORE",
+        "IPI点：MEMPHIS, DALLAS, CHICAGO",
+        "美湾：MIAMI, HOUSTON, TAMPA"
+      ],
+      "advantages": [
+        "自营COSCO & EMC美线合约，COSCO加拿大合约",
+        "联合联盟：SML, CMA, OOCL, MSC, MSK, WHL, ZIM等",
+        "快提服务：美森CLX，合德快提，COSCO定提",
+        "全链路中国出口美国全链路物流方案+专业清关"
+      ]
+    },
+    {
+      "id": "europe",
+      "name": "欧洲航线",
+      "ports": [
+        "OA联盟：COSCO, OOCL, EMC, CMA",
+        "PA联盟：HMM, ONE, YM",
+        "双子星联盟：HPL, MSK",
+        "独立运营：MSC"
+      ],
+      "advantages": [
+        "电商产品最优：COSCO, OOCL, MSK, CMA",
+        "承接小重柜：MSC, COSCO, OOCL",
+        "特种箱源多运价优：CMA, MSK, COSCO",
+        "欧洲PVA：中国出口到泛欧全链路物流解决方案"
+      ]
+    }
+  ],
+  "airFreight": {
+    "title": "空运服务",
+    "subtitle": "国家一级国际货运代理",
+    "description": "提供取货、包装、仓储、报关、订舱、运输、仓配等一条龙服务",
+    "routes": ["东南亚", "中东", "印度", "欧洲", "美国", "中南美"],
+    "carriers": [
+      { "name": "中华航空", "code": "CI" },
+      { "name": "国泰航空", "code": "CX" },
+      { "name": "长龙航空", "code": "GJ" },
+      { "name": "圆通航空", "code": "YG" },
+      { "name": "美国极地", "code": "PO" },
+      { "name": "土耳其航空", "code": "TK" },
+      { "name": "TNT航空", "code": "3V" },
+      { "name": "阿特拉斯", "code": "5Y" }
+    ]
+  },
+  "multimodal": [
+    {
+      "title": "内河联运服务",
+      "description": "已构建覆盖浙北杭嘉湖绍地区进入宁波舟山港、上海港的内河联运网络，同时在苏北、华南地区搭建内河联运渠道，帮助内陆腹地企业高效降本、提质增效。",
+      "ports": ["上海", "宁波", "太仓", "深圳", "广州"]
+    },
+    {
+      "title": "海铁联运服务",
+      "description": "依托各港口海铁平台资源，链接浙江、江苏、广东、河北等地的内陆铁路站点，依靠铁路运输的高时效优势，为企业节省预提落箱、进港费等额外费用。",
+      "networks": ["上海港海铁", "宁波港海铁", "平盐海铁", "天津港海铁"]
+    }
+  ],
+  "crossBorderEcommerce": {
+    "title": "跨境电商综合服务",
+    "steps": [
+      { "step": 1, "title": "资源对接", "description": "产品供应链、平台开店、第三方服务资源等" },
+      { "step": 2, "title": "资质备案", "description": "IC卡、传输ID申请、电商企业资质备案" },
+      { "step": 3, "title": "通关服务", "description": "海陆空0110、9610、9710、9810进出口双向通关" },
+      { "step": 4, "title": "出口代理运营", "description": "订单信息推送、进出口数据分析运用" },
+      { "step": 5, "title": "物流交付", "description": "进出口双向全链路物流解决方案" },
+      { "step": 6, "title": "结汇退税", "description": "阳光结汇、核销退税、政策红利" }
+    ]
+  },
+  "cta": {
+    "title": "立即开启智能物流新体验",
+    "steps": [
+      {
+        "step": 1,
+        "title": "联系专属顾问",
+        "description": "我们的方案专家将为您提供一对一咨询与系统演示"
+      },
+      {
+        "step": 2,
+        "title": "定制业务方案",
+        "description": "深度剖析您的业务痛点，量身打造物流数字化架构"
+      },
+      {
+        "step": 3,
+        "title": "无缝上线部署",
+        "description": "专业实施团队全程陪伴，确保系统平稳高效落地"
+      }
+    ]
+  },
+  "contact": {
+    "hotline": "400-888-8888",
+    "workingHours": "7×24小时在线",
+    "email": "service@bluefish.com",
+    "address": "浙江省杭州市萧山区华瑞汇金中心"
+  },
+  "tagline": "蓝鳛Bluefish - 让国际物流更简单",
+  "slogan": "专业 · 智能 · 高效 · 可靠"
+}

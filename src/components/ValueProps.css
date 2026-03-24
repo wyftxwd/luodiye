@@ -1,0 +1,117 @@
+/* ================================================================
+   Value Props / 优势业务 - 3-Column Premium Cards
+   ================================================================ */
+
+.value-props {
+  background: var(--color-white);
+}
+
+.value-props__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--space-8);
+}
+
+.value-props__card {
+  position: relative;
+  padding: var(--space-10) var(--space-8) var(--space-8);
+  background: var(--color-white);
+  border-radius: var(--radius-xl);
+  border: 1px solid var(--color-gray-200);
+  transition: all var(--transition-slow);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+}
+
+/* Top gradient bar */
+.value-props__card-top-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: var(--accent-gradient);
+  opacity: 0.7;
+  transition: opacity var(--transition-base), height var(--transition-base);
+}
+
+.value-props__card:hover {
+  border-color: var(--accent-border);
+  box-shadow: var(--shadow-card-hover);
+  transform: translateY(-6px);
+}
+
+.value-props__card:hover .value-props__card-top-bar {
+  opacity: 1;
+  height: 5px;
+}
+
+.value-props__icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 60px;
+  height: 60px;
+  margin-bottom: var(--space-5);
+  color: var(--color-primary-600);
+  background: var(--accent-bg);
+  border: 1px solid var(--accent-border);
+  border-radius: var(--radius-lg);
+  transition: all var(--transition-slow);
+}
+
+.value-props__card:hover .value-props__icon {
+  transform: scale(1.08);
+  box-shadow: 0 8px 24px var(--accent-bg);
+}
+
+.value-props__title {
+  font-family: var(--font-heading);
+  font-size: var(--font-size-xl);
+  font-weight: 700;
+  color: var(--color-gray-900);
+  margin-bottom: var(--space-3);
+}
+
+.value-props__desc {
+  font-size: var(--font-size-sm);
+  color: var(--color-gray-500);
+  line-height: var(--line-height-relaxed);
+  margin-bottom: var(--space-6);
+}
+
+.value-props__highlights {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.value-props__tag {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--space-1) var(--space-3);
+  font-size: var(--font-size-xs);
+  font-weight: 500;
+  color: var(--color-primary-700);
+  background: var(--color-primary-50);
+  border: 1px solid var(--color-primary-100);
+  border-radius: var(--radius-full);
+  transition: all var(--transition-fast);
+}
+
+.value-props__card:hover .value-props__tag {
+  background: var(--color-primary-100);
+}
+
+@media (max-width: 1024px) {
+  .value-props__grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-6);
+  }
+}
+
+@media (max-width: 640px) {
+  .value-props__grid {
+    grid-template-columns: 1fr;
+  }
+}
